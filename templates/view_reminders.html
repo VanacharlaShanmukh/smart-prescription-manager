@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+    <title>
+        Medicine Reminders
+    </title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static',
+          filename='style.css') }}">
+
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>
+            Medicine Reminders
+        </h1>
+
+        <hr>
+
+        {% for row in reminders %}
+
+            <div class="record">
+
+                <h3>
+                    Medicine:
+                    {{ row[1] }}
+                </h3>
+
+                <h3>
+                    Time:
+                    {{ row[2] }}
+                </h3>
+
+                <br>
+
+                <a href="/delete_reminder/{{ row[0] }}">
+
+                    Delete Reminder
+
+                </a>
+
+            </div>
+
+            <hr>
+
+        {% endfor %}
+
+        <br>
+
+        <a href="/reminder">
+
+            Add New Reminder
+
+        </a>
+
+        <br><br>
+
+        <a href="/dashboard">
+
+            Back To Dashboard
+
+        </a>
+
+    </div>
+
+</body>
+
+</html>

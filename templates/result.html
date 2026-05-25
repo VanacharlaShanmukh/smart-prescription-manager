@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+    <title>
+        OCR Result
+    </title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static',
+          filename='style.css') }}">
+
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>
+            OCR Extraction Result
+        </h1>
+
+        <hr>
+
+        <h3>
+            Extracted Prescription Text
+        </h3>
+
+        <pre>
+{{ text }}
+        </pre>
+
+        <hr>
+
+        <h3>
+            Prescription Saved Successfully
+        </h3>
+
+        <br>
+
+        <a href="/">
+
+            Upload Another Prescription
+
+        </a>
+
+        <br><br>
+
+        <a href="/history">
+
+            View Prescription History
+
+        </a>
+
+        <br><br>
+
+        <a href="/dashboard">
+
+            Back To Dashboard
+
+        </a>
+
+    </div>
+
+</body>
+
+</html>

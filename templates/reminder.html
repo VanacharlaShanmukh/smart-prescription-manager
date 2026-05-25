@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+    <title>
+        Medicine Reminder
+    </title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static',
+          filename='style.css') }}">
+
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>
+            Medicine Reminder
+        </h1>
+
+        <hr>
+
+        <form action="/add_reminder"
+              method="POST">
+
+            <label>
+                Medicine Name
+            </label>
+
+            <br><br>
+
+            <input type="text"
+                   name="medicine"
+
+                   required>
+
+            <br>
+
+            <label>
+                Reminder Time
+            </label>
+
+            <br><br>
+
+            <input type="time"
+                   name="time"
+
+                   required>
+
+            <br>
+
+            <button type="submit">
+
+                Save Reminder
+
+            </button>
+
+        </form>
+
+        <hr>
+
+        <a href="/view_reminders">
+
+            View All Reminders
+
+        </a>
+
+        <br><br>
+
+        <a href="/dashboard">
+
+            Back To Dashboard
+
+        </a>
+
+    </div>
+
+</body>
+
+</html>

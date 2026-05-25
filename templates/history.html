@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+    <title>
+        Prescription History
+    </title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static',
+          filename='style.css') }}">
+
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>
+            Prescription History
+        </h1>
+
+        <hr>
+
+        {% for row in data %}
+
+            <div class="record">
+
+                <h3>
+                    Prescription ID:
+                    {{ row[0] }}
+                </h3>
+
+                <pre>
+{{ row[1] }}
+                </pre>
+
+                <br>
+
+                <a href="/delete_prescription/{{ row[0] }}">
+
+                    Delete Prescription
+
+                </a>
+
+            </div>
+
+            <hr>
+
+        {% endfor %}
+
+        <br>
+
+        <a href="/dashboard">
+
+            Back To Dashboard
+
+        </a>
+
+    </div>
+
+</body>
+
+</html>

@@ -1,0 +1,189 @@
+body {
+
+    font-family: Arial, sans-serif;
+
+    background: #eef2ff;
+
+    margin: 0;
+
+    padding: 0;
+}
+
+/* MAIN CONTAINER */
+
+.container {
+
+    width: 80%;
+
+    max-width: 900px;
+
+    margin: auto;
+
+    margin-top: 40px;
+
+    background: white;
+
+    padding: 30px;
+
+    border-radius: 12px;
+
+    box-shadow: 0px 4px 15px rgba(0,0,0,0.1);
+}
+
+/* HEADINGS */
+
+h1 {
+
+    text-align: center;
+
+    color: #1e3a8a;
+}
+
+h2 {
+
+    color: #1e40af;
+}
+
+h3 {
+
+    color: #334155;
+}
+
+/* NAVIGATION */
+
+.navbar {
+
+    background: #1e3a8a;
+
+    padding: 15px;
+
+    border-radius: 10px;
+
+    margin-bottom: 30px;
+}
+
+.navbar a {
+
+    color: white;
+
+    margin-right: 15px;
+
+    text-decoration: none;
+
+    font-weight: bold;
+}
+
+.navbar a:hover {
+
+    text-decoration: underline;
+}
+
+/* BUTTONS */
+
+button {
+
+    background: #2563eb;
+
+    color: white;
+
+    border: none;
+
+    padding: 12px 20px;
+
+    border-radius: 6px;
+
+    cursor: pointer;
+
+    font-size: 15px;
+}
+
+button:hover {
+
+    background: #1d4ed8;
+}
+
+/* LINKS */
+
+a {
+
+    text-decoration: none;
+
+    color: white;
+
+    background: #2563eb;
+
+    padding: 10px 15px;
+
+    border-radius: 6px;
+
+    display: inline-block;
+}
+
+a:hover {
+
+    background: #1d4ed8;
+}
+
+/* INPUT FIELDS */
+
+input {
+
+    width: 100%;
+
+    padding: 12px;
+
+    margin-top: 5px;
+
+    margin-bottom: 20px;
+
+    border-radius: 6px;
+
+    border: 1px solid #cbd5e1;
+
+    font-size: 15px;
+}
+
+/* TEXT DISPLAY */
+
+pre {
+
+    background: #f1f5f9;
+
+    padding: 20px;
+
+    border-radius: 8px;
+
+    font-size: 15px;
+
+    white-space: pre-wrap;
+}
+
+/* RECORD CARDS */
+
+.record {
+
+    background: #f8fafc;
+
+    padding: 20px;
+
+    border-radius: 10px;
+
+    margin-bottom: 20px;
+
+    border-left: 5px solid #2563eb;
+}
+
+/* HORIZONTAL LINE */
+
+hr {
+
+    margin-top: 25px;
+
+    margin-bottom: 25px;
+
+    border: 0;
+
+    height: 1px;
+
+    background: #cbd5e1;
+}

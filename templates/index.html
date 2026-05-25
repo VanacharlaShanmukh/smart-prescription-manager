@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+    <title>
+        Upload Prescription
+    </title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static',
+          filename='style.css') }}">
+
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>
+            Smart Prescription Manager
+        </h1>
+
+        <hr>
+
+        <h2>
+            Upload Prescription
+        </h2>
+
+        <form action="/upload"
+              method="POST"
+
+              enctype="multipart/form-data">
+
+            <label>
+                Select Prescription Image
+            </label>
+
+            <br><br>
+
+            <input type="file"
+                   name="prescription"
+
+                   required>
+
+            <br>
+
+            <button type="submit">
+
+                Upload Prescription
+
+            </button>
+
+        </form>
+
+        <hr>
+
+        <h3>
+            Quick Navigation
+        </h3>
+
+        <br>
+
+        <a href="/dashboard">
+            Dashboard
+        </a>
+
+        <br><br>
+
+        <a href="/history">
+            Prescription History
+        </a>
+
+    </div>
+
+</body>
+
+</html>

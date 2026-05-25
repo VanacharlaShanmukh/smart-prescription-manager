@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <link rel="stylesheet"
+      href="{{ url_for('static',
+      filename='style.css') }}">
+
+    <title>Dashboard</title>
+
+</head>
+
+<body>
+    <div class="container">
+        <div class="navbar">
+
+        <a href="/dashboard">
+        Dashboard
+        </a>
+
+        <a href="/">
+        Upload
+        </a>
+
+        <a href="/history">
+        History
+        </a>
+
+        <a href="/view_reminders">
+        Reminders
+        </a>
+
+        <a href="/view_appointments">
+        Appointments
+        </a>
+
+</div>
+    </div>
+
+    <h1>
+        Smart Prescription Manager
+    </h1>
+
+    <hr>
+
+    <h2>
+        Dashboard
+    </h2>
+
+    <h3>
+        Total Prescriptions:
+        {{ total }}
+    </h3>
+
+    <hr>
+
+    <h3>Navigation</h3>
+
+    <br>
+
+    <a href="/">
+        Upload Prescription
+    </a>
+
+    <br><br>
+
+    <a href="/history">
+        View Prescription History
+    </a>
+
+    <br><br>
+
+    <a href="/reminder">
+        Add Medicine Reminder
+    </a>
+
+    <br><br>
+
+    <a href="/view_reminders">
+        View Medicine Reminders
+    </a>
+
+    <br><br>
+
+    <a href="/appointment">
+        Add Appointment
+    </a>
+
+    <br><br>
+
+    <a href="/view_appointments">
+        View Appointments
+    </a>
+
+    <hr>
+
+    <h3>
+        Real-Time Features Active
+    </h3>
+
+    <ul>
+
+        <li>
+            OCR Prescription Extraction
+        </li>
+
+        <li>
+            Medicine Reminder Alerts
+        </li>
+
+        <li>
+            Appointment Alerts
+        </li>
+
+    </ul>
+</div>
+</body>
+
+</html>
